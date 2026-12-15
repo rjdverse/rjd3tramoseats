@@ -599,7 +599,7 @@ tramo_refresh <- function(
     } else if (policy == "Outliers") {
         jdom <- rjd3toolkit::.jdomain(period, NULL, start)
     } else {
-        jdom <- jdom <- rjd3toolkit::.jdomain(0, NULL, NULL)
+        jdom <- rjd3toolkit::.jdomain(0, NULL, NULL)
     }
     jnspec <- .jcall(
         "jdplus/tramoseats/base/r/Tramo",
@@ -661,7 +661,7 @@ tramoseats_refresh <- function(
     } else if (policy == "Outliers") {
         jdom <- rjd3toolkit::.jdomain(period, NULL, start)
     } else {
-        jdom <- jdom <- rjd3toolkit::.jdomain(0, NULL, NULL)
+        jdom <- rjd3toolkit::.jdomain(0, NULL, NULL)
     }
     jnspec <- .jcall(
         "jdplus/tramoseats/base/r/TramoSeats",

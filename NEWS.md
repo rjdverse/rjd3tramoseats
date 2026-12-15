@@ -14,7 +14,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Changed
 
 - Function `.jtramoseats()` renamed `jtramoseats()` [#98](https://github.com/rjdverse/rjd3tramoseats/issues/98).
-Function `.jtramoseats()` now deprecated
+  Function `.jtramoseats()` now deprecated
+- Updated jdplus-main JARS from 3.9.1-SNAPSHOT to [3.10.0](https://github.com/jdemetra/jdplus-main/releases/tag/v3.10.0)
 
 ## [3.9.0] - 2026-09-23
 

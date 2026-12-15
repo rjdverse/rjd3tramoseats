@@ -57,7 +57,7 @@ print.JD3_SEATS <- function(x, ...) {
         x$stochastics$series$data,
         x$stochastics$sa$data,
         x$stochastics$t$data,
-        x$stochastics$sa$data,
+        x$stochastics$s$data,
         x$stochastics$i$data
     )
     colnames(tableau) <- c(

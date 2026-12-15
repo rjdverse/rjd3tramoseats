@@ -356,7 +356,7 @@ tramoseats_spec <- function(
 
     # ESTIMATE
     pspec$estimate$span <- rjd3toolkit::.r2p_span(rspec$estimate$span)
-    pspec$estimate$ml - rspec$estimate$ml
+    pspec$estimate$ml <- rspec$estimate$ml
     pspec$estimate$tol <- rspec$estimate$tol
     pspec$estimate$ubp <- rspec$estimate$ubp
 

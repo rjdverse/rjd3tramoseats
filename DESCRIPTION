@@ -1,7 +1,7 @@
 Type: Package
 Package: rjd3tramoseats
 Title: Seasonal Adjustment with TRAMO-SEATS in 'JDemetra+' 3.x
-Version: 3.9.0
+Version: 3.10.0
 Authors@R: c(
     person("Jean", "Palate", , "palatejean@gmail.com", role = "aut"),
     person("Alain", "Quartier-la-Tente", , "alain.quartier@yahoo.fr", role = "aut",
@@ -25,20 +25,21 @@ Depends:
     R (>= 4.1.0)
 Imports:
     rJava (>= 1.0-6),
-    rjd3jars (>= 0.0.6),
-    rjd3toolkit (>= 3.9.0),
+    rjd3jars (>= 0.0.7),
+    rjd3toolkit (>= 3.10.0),
     RProtoBuf (>= 0.4.25),
     stats,
     utils
 Suggests: 
     spelling
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
 Language: en-GB
 Roxygen: list(markdown = TRUE)
 SystemRequirements: Java (>= 21)
 Collate: 
     'deprecated.R'
+    'options.R'
     'print.R'
     'utils.R'
     'tramoseats_rslts.R'

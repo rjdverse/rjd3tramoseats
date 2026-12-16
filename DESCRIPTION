@@ -1,7 +1,7 @@
 Type: Package
 Package: rjd3tramoseats
 Title: Seasonal Adjustment with TRAMO-SEATS in 'JDemetra+' 3.x
-Version: 3.10.0
+Version: 3.10.0.9000
 Authors@R: c(
     person("Jean", "Palate", , "palatejean@gmail.com", role = "aut"),
     person("Alain", "Quartier-la-Tente", , "alain.quartier@yahoo.fr", role = "aut",
@@ -32,6 +32,9 @@ Imports:
     utils
 Suggests: 
     spelling
+Remotes: 
+    github::rjdverse/rjd3jars,
+    github::rjdverse/rjd3toolkit
 Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
 Language: en-GB

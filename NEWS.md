@@ -7,6 +7,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [3.10.0] - 2026-12-16
+
 ### Added
 
 - New function `jtramo()` [#99](https://github.com/rjdverse/rjd3tramoseats/issues/99)
@@ -110,7 +112,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 * New JARS related to version [3.1.0](https://github.com/jdemetra/jdplus-main/releases/tag/v3.1.0)
 
-[Unreleased]: https://github.com/rjdverse/rjd3tramoseats/compare/v3.9.0...HEAD
+[Unreleased]: https://github.com/rjdverse/rjd3tramoseats/compare/v3.10.0...HEAD
+[3.10.0]: https://github.com/rjdverse/rjd3tramoseats/compare/v3.9.0...v3.10.0
 [3.9.0]: https://github.com/rjdverse/rjd3tramoseats/compare/v3.8.0...v3.9.0
 [3.8.0]: https://github.com/rjdverse/rjd3tramoseats/compare/v3.7.1...v3.8.0
 [3.7.1]: https://github.com/rjdverse/rjd3tramoseats/compare/v3.6.0...v3.7.1
